@@ -192,6 +192,113 @@ float pay_me = 0.0f;
     return 0;
 }
 
+体重指数（BMI）是世界卫生组织（WHO）推荐国际统一使用的肥胖分型标准，即BMI＝体重／身高2（kg/m2）。小于 18.5 属于"偏瘦"，大于等于 18.5 小于 20.9 属于"苗条"，大于等于 20.9 小于等于 24.9 属于"适中"，超过 24.9 属于"偏胖"。下面由你来编写一段逻辑，输入用户的身高和体重，计算出对应的体重指数，并返回他们的身材状态。
 
+#include <iostream>
+using namespace std;
+
+int main()
+{
+float hei = 0.0f, wei = 0.0f;
+
+    cin >> wei >> hei;
+    
+    float bmi = wei / (hei * hei);
+    
+    if (bmi < 18.5)
+    {
+        cout << "偏瘦" << endl;
+    } else if (bmi >= 18.5 && bmi < 20.9)
+    {
+        cout << "苗条" << endl;
+    } else if (bmi >= 20.9 && bmi <= 24.9)
+    {
+        cout << "适中" << endl;
+    } else
+    {
+        cout << "偏胖" << endl;
+    }
+    
+    return 0;
+}
+
+键盘录入一个成绩（整数），判断并输出成绩的等级，如果用户输入成绩不合法（小于0或者大于100）则输出成绩不合法。
+ 90-100 优秀
+ 80-89  良
+ 70-79  中
+ 60-69  及格
+ 0-59   差
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+int score = 0;
+
+    cin >> score;
+    
+    if (score >= 0 && score < 60)
+    {
+        cout << "差";
+    }
+    else if (score >= 60 && score < 70)
+    {
+        cout << "及格";
+    } 
+    else if (score >= 70 && score < 80)
+    {
+        cout << "中";
+    }
+    else if (score >= 80 && score < 90)
+    {
+        cout << "良";
+    } 
+    else if (score >= 90 && score <= 100)
+    {
+        cout << "优秀";
+    } 
+    else
+    {
+        cout << "成绩不合法";
+    }
+    
+    return 0;
+}
+
+键盘录入一个月份 month，判断属于哪个季节。（3 - 5 月为春季、6 - 8 月为夏季、9 - 11 月为秋季、12，1，2 月为冬季）
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+int month = 0;
+
+    cin >> month;
+    
+    if (month >= 3 && month <= 5)
+    {
+        cout << "春季";
+    }
+    else if (month >= 6 && month <= 8)
+    {
+        cout << "夏季";
+    } 
+    else if (month >= 9 && month <= 11)
+    {
+        cout << "秋季";
+    }
+    else if (month == 12 ||( month <= 2 && month > 0))
+    {
+        cout << "冬季";
+    }
+    else
+    {
+        cout << "不合法";
+    }
+    
+    return 0;
+}
 
 
