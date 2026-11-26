@@ -1,4 +1,5 @@
 .txt
 .pn
 .idea/
-
+cpp/*.exe
+cpp/build/
