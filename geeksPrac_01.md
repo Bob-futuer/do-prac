@@ -214,3 +214,99 @@ string c = "";
     
     return 0;
 }
+
+Given a program template, declare four variables named a, b, c, and d with the data types int, float, double, and long long respectively inside the required scope.
+
+#include <iostream>
+#include <typeinfo>
+using namespace std;
+
+int main() {
+
+    // Code here to declare the variables
+    int a =0;
+    float b = 0.0f;
+    double c = 0.0;
+    long long d = 0;
+
+    // Variables declaration checking (Please do not change)
+    if ((typeid(a) == typeid(int)) and (typeid(b) == typeid(float)) and
+        (typeid(c) == typeid(double)) and (typeid(d) == typeid(long long)))
+        cout << "verified\n";
+
+    return 0;
+}
+
+Given a double value d, typecast it to an integer value and print it.
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+float num1 = 0.0f;
+
+    cin >> num1;
+    
+    cout << int(num1) << endl;
+    
+    return 0;
+}
+
+There are times when your answer is a floating point that contains undesired amount of digits after decimal.
+
+Here, we'll learn how to get a precise answer out of a floating number. You are given two floating numbers a and b.
+
+You need to print the value of a/b rounded to exactly 3 decimal places.
+
+You may use library precision methods.
+
+You need to print the result (return type is void) without any spaces around it.
+
+class Solution {
+public:
+void precise(float a, float b) {
+// code here
+
+        float con = a/b;
+        
+        printf("%.3f\n", con);
+    }
+};
+
+Given one integer a, float b and  long c variable. Add values of these variables and store the result into an auto variable ans.
+
+#include <iostream>
+using namespace std;
+
+int main() {
+int a;
+float b;
+long c;
+cin >> a >> b >> c;
+
+    // code here
+    float ans = 0.0f;
+    
+    ans = a + b + c;
+
+    // printing the ans
+    cout << ans << endl;
+    return 0;
+}
+
+There are times when your answer is a double data type and you want to show the same in scientific format. You need to take a double data type variable as  a and output its value in scientific format upto 4 precision.
+
+#include <iostream>
+using namespace std;
+
+int main() {
+// code here
+double a = 0.0;
+
+    cin >> a;
+    
+    printf("%.4e\n", a);
+
+    return 0;
+}
