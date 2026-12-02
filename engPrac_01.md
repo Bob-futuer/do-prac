@@ -86,4 +86,61 @@ For now, however, duanju resembles an earlier Chinese expression, kung fu: the o
 
 
 
+Bruce loves music because it makes him feel easy. He is shy, and making friends has been hard for him. That's why his mother asked him to take the bus this year. "You'd better not sit there with your headphones on," she told him.
+
+Bruce nodded. But the moment he sat on the bus, he put on his headphones and closed his eyes. He was soon lost in a song of his favorite band, the Blue-Bob. Suddenly, he sensed someone around him. He opened his eyes and saw a boy from his grade.
+
+"Hey, Bruce? I'm Mike," the boy said. "I think we both take the music class. Did i hear you singing a song by the Blue-Bob just now?"
+
+"Un, no," Bruce's face turned red. "That wasn't me." Mike looked a little surprised. But he said nothing and went away.
+
+For the next few days, Bruce regretted telling a lie to Mike."Maybe he also loves the Blue-Bob," he thought. So when they saw each other on the bus the next day, Bruce managed to wear a smile on his face.
+
+"Hi, Bruce," Mike said. "I can hear your music every day, and you have such a good taste."
+
+Bruce's eyes lit up. "Don't you think the songs are too old?" he asked. "Not at all," Mike answered. "I love songs of the past, too."
+
+Bruce listened as Mike talked about his favorite songs. And they shared the headphones, singing softly along with the music until Bruce got off at his stop.
+
+"See you tomorrow!" Mike said.
+
+Bruce waved goodbye. "I must tell Mom how i met Mike and we had the best time...with headphones on," he smiled to himself.
+
+1. What do we know about Bruce?
+A. He often tells lies.
+B. Making friends is easy for him.
+C. Music makes him feel easy.
+D. He seldom puts headphones on.
+choose C （√）
+
+2. How did Bruce feel after he lied to Mike?
+A. Regretful.
+B. Satisfied.
+C. Surprised.
+D. Thankful.
+choose A （√）
+
+3. In what way are Bruce and Mike similar to each other?
+A. They are both shy.
+B. They both like old songs.
+C. They are in the same band.
+D. They used to take the bus to school.
+choose B （√）
+
+4. What is the right order of the following events according to the passage? 1.Bruce's eyes lit up. 2. Bruce's face turned red. 3. Bruce shared his headphones. 4. Bruce told his best time to his mom.
+A. 2134
+B. 2341
+C. 3214
+D. 3142
+choose A （√）
+
+5. What is the best title for the passage?
+A. An amazing Band
+B. The Ways of Making Friends
+C. The Music from Headphones
+D. The Friendship with Headphones on
+choose D （√）
+
+
+
 
