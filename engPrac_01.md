@@ -143,4 +143,26 @@ choose D （√）
 
 
 
-If you're planning a trip in autumn, the best thing you can do is to get out of the big cities and into nature.
+If you're planning a trip in autumn, the best thing you can do is to get out of the big cities and into nature. China has many natural places that look best in autumn. Let's take a look!
+
+Red Leaves Valley
+
+In Jilin Province, you can see amazing red leaves in Red Leaves Valley every autumn. The bright red maple trees look beautiful with the mountains behind them.
+
+You can drive (about 1.5 hours) or take autumn tour buses.
+
+Jiuzhaigou Nature Reserve
+
+Jiuzhaigou Nature Reserve is famous for its wild pandas and beautiful blue lakes, but October is the best time to visit when the trees turn bright red.
+
+You can fly to Chengdu and then drive about 6 hours north, or take a shorter flight to Jiuzhai Huanglong Airport, it's still a two-hour drive to the park.
+
+Yellow Mountains
+
+The Yellow Mountains in Anhui Province are beautiful all year round. But autumn makes them special. These famous mountains have inspired Chinese painters for centuries with their wonderful shapes. When autumn comes, the mountains turn golden yellow and deep red. This creates an even more breathtaking view.
+
+Kanas Lake
+
+In Xinjiang Uygur Autonomous Region, there's a special place called Kanas Lake. It has thick forests with trees that turn yellow and red in autumn.
+
+But it's not easy to get there because it's far away. The best way to visit it is to join a tour group from Urumqi.
