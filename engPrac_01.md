@@ -143,4 +143,4 @@ choose D （√）
 
 
 
-
+If you're planning a trip in autumn, the best thing you can do is to get out of the big cities and into nature.
