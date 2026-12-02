@@ -62,5 +62,28 @@ This is the greatest challenge facing defenders of free trade. It's exceedingly 
 
 If free-traders are going to win policy arguments in the future, they'll have to find a way of forging bonds of affection between American consumers and foreign producers. Only by de-anonymizing the men and women who supply us with the goods and services we enjoy from overseas and by creating a sense of solidarity and relationship across borders that transcends economic interest can free trade win the day. Otherwise, the inborn biological upper hand that protectionists have in the form of nationalist solidarity is bound to win the day at the ballot box.
 
+How Do You Say "Duanju" in English
+
+English speakers already have phrases such as "short drama" and "microdrama," so why are some of them beginning to use the Chinese word duanju?
+
+The answer lies not only in language, but also in the rapid international growth of a particular entertainment format.
+
+Duanju refers to mobile dramas built around very short episodes, quick storytelling and frequent surprises. They are designed for people who watch on phones and may have only a few minutes to spare.
+
+Although the stories vary, many use widely understood themes, including ambition, family conflict, romance and personal change.
+
+Chinese companies have helped turn this format into an exportable digital product. Their advantage comes from a broad supply of online stories, efficient production methods and experience in attracting mobile viewers.
+
+Artificial intelligence is increasingly used to revise scripts, generate video and adapt dialogue for different languages, allowing producers to release content faster and at lower cost.
+
+The word's spread therefore reflects more than the popularity of several programmes.
+
+When foreign media and industry workers use duanju instead of translating it, they recognise that the format has features and a production model closely associated with China.
+
+Still, widespread use does not automatically make a word a permanent part of English. Its future will depend on whether the dramas continue to attract audiences and influence producers abroad.
+
+For now, however, duanju resembles an earlier Chinese expression, kung fu: the original name is travelling because the cultural product itself has become difficult to ignore.
+
+
 
 
