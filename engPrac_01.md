@@ -166,3 +166,39 @@ Kanas Lake
 In Xinjiang Uygur Autonomous Region, there's a special place called Kanas Lake. It has thick forests with trees that turn yellow and red in autumn.
 
 But it's not easy to get there because it's far away. The best way to visit it is to join a tour group from Urumqi.
+
+
+1. Which is the best season to visit these four places?
+A. Spring.
+B. Summer.
+C. Autumn.
+D. Winter.
+choose C (√)
+
+2. What is Jiuzhaigou Nature Reserve famous for?
+A. Thick forests and yellow trees.
+B. Maple trees and amazing leaves.
+C. Wonderful mountains and a long history.
+D. Wild pandas and beautiful blue lakes.
+choose D （√）
+
+3. Which place has inspired Chinese painters for centuries?
+A. Kanas Lake.
+B. Yellow Mountains.
+C. Red Leaves Valley.
+D. Jiuzhaigou Nature Reserve.
+choose B (√)
+
+4. Which is the best way to visit Kanas Lake?
+A. To drive a car.
+B. To take a bus.
+C. To take a plane.
+D. To join a tour group
+choose D (√)
+
+5. Where is the passage probably from?
+A. A history novel.
+B. A science textbook.
+C. A travel magazine.
+D. A sports website.
+choose C (√)
