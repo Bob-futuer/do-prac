@@ -214,3 +214,33 @@ More studies show that crying also creates another helpful chemical. This chemic
 Anybody may meet difficulties or feel sad from time to time. We do not need a pretend to be strong. Remember that people who allow themselves to cry are healthier.
 
 So, just let tears drop when you feel down!
+
+
+1. Scientists made the volunteers cry in the second step by_
+A. cutting onions
+B. reading a book
+C. watching a sad movie
+D. listening to music
+choose A (√)
+
+2. What does the underlined word "recover" in Paragraph 3 mean?
+A. Get worse.
+B. Get hurt.
+C. Get better.
+D. Get excited.
+choose C (√)
+
+3. Which of the following statements is TRUE according to the passage?
+A. Tears can always be good for eyes.
+B. Tears from onions have harmful
+C. Crying is always bad.
+D. Crying when you are sad is good for health.
+choos D (√)
+
+4. What is the best title for the passage?
+A. Protecting Eyes Is Important
+B. Hiding Feelings Is Necessary
+C. Let Tears Drop When You Feel Down
+D. Sleeping Is Relaxing
+choos C (√)
+
