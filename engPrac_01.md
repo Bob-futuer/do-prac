@@ -202,3 +202,15 @@ B. A science textbook.
 C. A travel magazine.
 D. A sports website.
 choose C (√)
+
+
+
+Many people used to believe that crying means weakness, especially for men. However, holding back tears can harm our bodies, while sometimes crying actually helps us relax and stay healthy.
+
+Scientists did research on tears. At first, they asked volunteers to watch a sad movie and collected their tears. Secondly, they made the same people cry by cutting onions. The results were very different. Tears from sadness can take away harmful chemicals. If the chemicals stay in our bodies for too long, they may cause heart and blood problems. But tears from cutting onions can't.
+
+More studies show that crying also creates another helpful chemical. This chemical helps wounds heal faster. In fact, the more a person cries after getting hurt, the sooner he or she will recover. So crying is not that bad. It is natural medicine for our bodies.
+
+Anybody may meet difficulties or feel sad from time to time. We do not need a pretend to be strong. Remember that people who allow themselves to cry are healthier.
+
+So, just let tears drop when you feel down!
