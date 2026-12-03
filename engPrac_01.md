@@ -244,3 +244,34 @@ C. Let Tears Drop When You Feel Down
 D. Sleeping Is Relaxing
 choos C (√)
 
+
+One upon a time, there was a little horse living with his mother alone on a farm happily. One sunny morning, his mother told him to take some cron to the other side of the river.
+
+When the little horse got to the river, he stopped. He was afraid to cross it, because he didn't know how deep the river was.
+
+He saw an old cow eating grass nearby. "Is the river deep?" he asked. The cow said, "Not at all. The water only comes up to my legs."
+
+Just then, a small squirrel ran by. "Don't go in!" she shouted. "The river is very deep. My friend died in it."
+
+The little horse didn't know what to do. He went back home to ask his mother. His mother told him kindly, "Don't just listen to others. Try it yourself."
+
+The little horse returned to the river. He walked into the water slowly. He found the river was just right for him. He crossed it safely.
+
+From this story, we can learn that we should try things by ourselves instead of only listening to other people.
+
+根据短文内容，判断小题正误
+
+1. A little horse lived with his parents on a farm happily.   
+F (pass)
+
+2. The cow thought the water wasn't deep at all.
+T (pass)
+
+3. The squirrel warned the horse because her friend died in the river.
+T (pass)
+
+4. The little horse's mom asked him to cross the river with her.
+F (pass)
+
+5. Other people's advice is not always good for us.
+T (pass)
