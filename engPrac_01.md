@@ -275,3 +275,44 @@ F (pass)
 
 5. Other people's advice is not always good for us.
 T (pass)
+
+
+
+Ayi is a 22-year-old girl from Kashgar, Xinjiang. She became well-known in a new season of the TV programme, which tells people how young people build their careers after leaving school. The programme followed 12 students who studied Traditional Chinese Medicine (TCM). AS the youngest one, Ayi at first was unnoticed. By the end of the season, however, she surprised all with her great progress.
+
+Ayi was not from a family of doctors. Her earliest interest in traditional medicine was awakened in her old town. In that place, people believed mutton soup cured illness faster than seeing doctors in hospital. When her grandmother died of illness, she realized good doctors are needed in this place. That was when she decided to become one to serve the people there.
+
+In 2018, thanks to an education program for Xinjiang middle school students, Ayi had a chance to study in a Shenzhen high school. Three years later, she was accepted by Guangzhou University of Chinese Medicine.
+
+However, the road to becoming a TCM doctor was never easy. For her, it's especially difficult to understand ancient Chinese medical books. "Terms, like yin and yang, were totally a new way of thinking. So I was always half a step behind my classmates," Ayi said. To catch up, she put in more time and developed a study method of her own. Along with her schoolwork, Ayi got practical experience by taking part in more than 13 volunteer activities.
+
+Ayi's greatest dream is to return to Xinjiang and use her TCM knowledge to serve local people. "Back in Kashgar, I know many people don't look for medical care, so I believe it's deeply meaningful to use TCM, which is simple, cheap and works well," Ayi said.
+
+
+1. Why did Ayi become famous in the TV programme?
+A. Because she made great progress.
+B. Because she learned TCM by herself.
+C. Because she is the youngest one.
+D. Because she got best scores in the school.
+choose C (failed, the correct answer is A)
+
+2. What made Ayi decide to be a doctor?
+A. The dream of her family.
+B. The medical needs in her hometown.
+C. The advice from her grandmother.
+D. The visit to the local hospital.
+choose C (failed, the correct answer is B)
+
+3. Which word can best describe Ayi?
+A. Honest
+B. Friendly
+C. Hard-working
+D. Humorous
+choose C (pass)
+
+4. What is the best title of the text?
+A. A Journey into TCM.
+B. The changes in TCM.
+C. A Programme About Dream.
+D. The Meaning of Volunteer Work.
+choose A (pass)
