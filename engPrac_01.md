@@ -336,5 +336,25 @@ A. To enjoy warm weather.
 B. To collect tree leaves.
 C. To clean soot out of house.
 D. To welcome birds back.
-choose C
+choose C (pass)
 
+2. Which of the following is an advantage of spring-cleaning?
+A. It makes you feel proud.
+B. It gets you closer to nature.
+C. It helps you sleep better.
+D. It brings your family good luck.
+choose A (pass)
+
+3. How can you best tidy up according to the text?
+A. By making it fun.
+B. By recording its time.
+C. By doing it alone.
+D. By asking an expert.
+choose A (pass)
+
+4. What's the purpose of the text?
+A. To introduce the steps of spring-cleaning.
+B. To encourage people to do spring-cleaning.
+C. To suggest holding spring-cleaning competitions.
+D. To show different experiences of spring-cleaning.
+choose B (pass)
