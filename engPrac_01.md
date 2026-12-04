@@ -316,3 +316,25 @@ B. The changes in TCM.
 C. A Programme About Dream.
 D. The Meaning of Volunteer Work.
 choose A (pass)
+
+
+“Spring-cleaning" means cleaning a house completely, especially at the beginning of spring. People have done
+spring-cleaning for hundreds of years. They clean houses to make them bright and welcome new starts.
+
+Long ago people in the UK heated homes with coal and wood fires, which left soot around. Windows were shut in winter for
+warmth, so everything was dirty. When spring arrives, people breathed fresh air and made everything clean and nice. Humans are part of nature. When trees grow new leaves and birds build their homes, people feel it necessary to clean their houses. It's a tradition that humans have followed for centuries. 
+
+
+Spring-cleaning brings you lots of advantages. In winter, your body makes more melatonin, something that makes you sleepy and lazy -- so tidying can seem like hard work. As spring arrives, you will naturally become more active. Like any exercise, tidying gets you moving. Family cleaning can make the whole family much closer because you are working together. When everything is done, you feel proud of yourself and look forward to enjoying your tidy, fresh space.
+
+The best way to tidy up is to make it fun. Rhi Morgan, a famous home-making expert, says, "Put some music on and dance while you clean to make it a party." You can turn it into a game by setting a timer, finding out how many things you can put away before time runs out. While doing housework together with family members, hold a competition to find the most unpaired socks or small toys around. If you like cleaning alone, listen to a story during tidying time.
+
+So why not welcome your spring with a spring-cleaning?
+
+1. Why did people in the UK do spring-cleaning long ago?
+A. To enjoy warm weather.
+B. To collect tree leaves.
+C. To clean soot out of house.
+D. To welcome birds back.
+choose C
+
