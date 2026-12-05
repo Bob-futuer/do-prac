@@ -454,3 +454,43 @@ C. At the visitor's center.
 D. At the activity stations.
 choose C (pass)
 
+
+
+
+Across China, wind turbines now stand on hills. They also stand in deserts and near the coast. Long lines carry power from windy western areas to busy cities in the east. Last year, China added more wind power than other countries put together. Chinese companies are also selling more machines to other countries.
+
+This plan looks very smart. For China, clean energy is not only about protecting nature. It is also about keeping the country safe. If the country gets more power from winds and the sun, high oil prices will not hurt it much.
+
+But wind farms take a long time to build. Solar panels can go up fast. However, wind farms need a strong base. They need a windy place and good weather. Also, we need long lines to send power to cities. Sea wind farms are even harder to build. But they can give cheap power to more and more places.
+
+As wind farms grow, new challenges also appear. For example, the parts of old turbines are very large and hard to reuse. To solve this, Chinese companies are finding better ways to use these old parts again. This makes wind power truly green from start to finish.
+
+Although there are some problems, clean energy is still a top goal for China. Wind power gives us cleaner power. It also helps mitigate the energy cost and protects national safety. It makes sure our lights stay on in hard times.
+
+1. Why is wind power important for China according to Paragraph 2?
+A. Because it brings much more money.
+B. Because it provides power for busy cities.
+C. Because it protects nature and national safety.
+D. Because it helps build more foreign factories.
+choose C (pass)
+
+2. What can we learn about wind farms from Paragraph 3?
+A. They are very easy to build.
+B. They can be build quickly.
+C. They offer power at a low price.
+D. They make much noise at night.
+choose C (pass)
+
+3. What does the underlined word "mitigate" in the last paragraph mean?
+A. Reduce.
+B. Cause.
+C. Create.
+D. Follow.
+choose A (pass)
+
+4. What is the main purpose of the text?
+A. To introduce wind power in China.
+B. To show the advantages of clean energy.
+C. To explain how to build sea wind farms.
+D. To compare different ways of making power.
+choose A (pass)
