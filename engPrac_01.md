@@ -494,3 +494,45 @@ B. To show the advantages of clean energy.
 C. To explain how to build sea wind farms.
 D. To compare different ways of making power.
 choose A (pass)
+
+
+
+A woman in New Brunswick is helping hundreds of children experience one of the best parts of summer: the freedom of riding a bike with friends around the community.
+
+For the past 14 years, Krista Richard has been collecting donated bicycles, repairing them, and giving them away for free through her program, Bikes and Trikes for Everyone, in Moncton, Canada. It started as a simple act of kindness and now it has helped thousands of kids get back outside, make friends, and create lasting memories.
+
+This year alone, Krista says she set a new personal record by giving away 88 bikes in a single day. Last year, more than 400 bikes found new homes.
+
+Krista believes bikes do much more than provide fun. She says they help bring communities back together. "With all these video games, there's no social communication and people don't know who their neighbors are anymore," Krista told the CBC. "But if you get a group of kids on their bikes, then they get to know each other and then the families get to know each other. I think the more time you spend outside, the better."
+
+And the need continues to grow. More than 400 children are on the waiting list at present.
+
+For Krista, the effort is well worth it when she sees the smiles on a child's face. "I had one little boy... he got on it and he didn't want to go home," she said. "Every time he'd go by me, he would say,'You do a good job, you do a good job."
+
+1. What does Krista do with the donated bikes?
+A. She keeps them for herself.
+B. She sends them to other cities.
+C. She sells them to make money.
+D. She repairs and gives them away.
+choose D (pass)
+
+2. Why are bikes important according to Krista?
+A. Because they provide good exercise for kids.
+B. Because they teach kids how to repair things.
+C. Because they save time on the way to school.
+D. Because they help people communicate better.
+choose D (pass)
+
+3. How did the little boy feel about his new bike?
+A. Tired but satisfied.
+B. Happy and thankful.
+C. Worried but excited.
+D. Surprised and hopeful.
+choose B (pass)
+
+4. What's the text mainly about?
+A. A woman's invention.
+B. A woman's kindness.
+C. A woman's hobby.
+D. A woman's record.
+choose B (pass)
