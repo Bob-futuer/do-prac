@@ -394,3 +394,63 @@ B. Motorcycle helmets with AI are in great need.
 C. Motorcycling is becoming more and more popular.
 D. Motorcycle helmets are getting smarter and safer.
 choose D (pass)
+
+
+
+Summer Science Fun at the ZOO
+
+Come and celebrate the start of summer at the National Zoo! Join us for a fun Sunday full of science and animals.
+
+What to Do
+
+Play a Fun Zoo Game: Walk around the zoo to play a fun game. If you finish it, you can win a prize.
+
+Watch Animal Shows: Enjoy special shows to see animals doing fun things.
+
+Try Science Activities: Visit activity stations to do cool science things. You can meet the scientists. They work to protect wild animals and study nature around the world.
+
+Important Information
+
+When: Sunday, June 21, 2026
+
+Time: 10:00 a.m.-- 2:00 p.m.
+
+Where: All over the zoo
+
+Ticket price: FREE
+
+Know Before You Go
+
+Entering the zoo
+
+Everyone needs an Entry Pass to get in, even kids under 2. The passes are free. Please book them on the zoo's website. When you come, please have your QR code ready. All people in your group should enter together.
+
+Parking
+
+Parking is not free. If you park here, you need to pay. We suggest buying your parking ticket online before you come. The price is $20 if you buy early, or $30 on the day of the event. Please enter through the main car gate.
+
+Help and Service
+
+If you need help, please go to the visitor's center. Wheelchairs are provided there.
+
+1. How can visitors win a prize at the zoo?
+A. By finishing a fun game.
+B. By meeting the scientists.
+C. By watching animal shows.
+D. By visiting activity stations.
+choose A (pass)
+
+2. How can is the parking ticket if you buy one on June 21?
+A. $40.
+B. $30.
+C. $20.
+D. $10.
+choose B (pass)
+
+3. Where can visitors get a wheelchair>
+A. At the main car gate.
+B. At the parking lot.
+C. At the visitor's center.
+D. At the activity stations.
+choose C (pass)
+
