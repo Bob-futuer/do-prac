@@ -44,17 +44,17 @@ Consequently, trade as a topic of discussion provides an opportunity for liberal
 
 Strange as it might sound, the problem with trade in the modern world isn't a matter of dollars and cents. It's a matter of false consciousness. This observation is bound to set Marxist alarm bells ringing in the minds of some readers, but it was first made by Alexis de Tocqueville in 1840.
 
-Tracking the economic development of mankind from primitive to modern societies, Tocqueville observed a paradox unfolding over the centuries as economic realities and human experience of those realities strayed further and further from each other. In primitive societies, he notes, the division of labor was as yet undeveloped for the most part, requiring each person, family, or tribe to be relatively independent when it came to meeting their own basic material needs. Men bulit their own dwellings, farmed their own land, tended to their own livestock. This is not to deny that basic forms of trade took place, but, for the most part, our primitive ancestors lived fairly self-reliant, if crushingly poor, lives.
+Tracking the economic development of mankind from primitive to modern societies, Tocqueville observed a paradox unfolding over the centuries as economic realities and human experience of those realities strayed further and further from each other. In primitive societies, he notes, the division of labor was as yet undeveloped for the most part, requiring each person, family, or tribe to be relatively independent when it came to meeting their own basic material needs. Men built their own dwellings, farmed their own land, tended to their own livestock. This is not to deny that basic forms of trade took place, but, for the most part, our primitive ancestors lived fairly self-reliant, if crushingly poor, lives.
 
-However, the exclusively local and face-to-face nature of economic and political organzation in the ancient and prehistoric worlds constantly impressed upon these primitive peoples the uncontrollable relity of others and their needs. As Tocqueville notes, "as soon as a man begins to deal with common affairs in public, he begins to perceive that he is not so independent of his fellow men as he had first imagined, and that in order to obtain their support he must often lend them his cooperation."
+However, the exclusively local and face-to-face nature of economic and political organization in the ancient and prehistoric worlds constantly impressed upon these primitive peoples the uncontrollable reality of others and their needs. As Tocqueville notes, "as soon as a man begins to deal with common affairs in public, he begins to perceive that he is not so independent of his fellow men as he had first imagined, and that in order to obtain their support he must often lend them his cooperation."
 
 At the advent of the modern world, the division of labor spread further and further throughout society. Each person became more and more dependent on others for their basic needs. And yet, robbed of the engagement with our neighbors and with our local communities that our ancestors were forced into by circumstance, we feel ourselves to be more and more independent of one another. As we become more and more dependent on others, we become less and less conscious of our dependence on others. This is the paradox of trade in the modern world.
 
 The false consciousness that this paradox generates causes havoc on the debates we have about free trade. There is scarcely a single commodity in any American household that isn't dependent for its manufacture and sale, through one supply chain or another, on scores of different people spread out across the entire globe. But as Tocqueville already foresaw in 1840, we do not feel dependent on these strangers for our way of life. No sense of the dependence of our own material welfare on their work ever strikes our national consciousness. We rarely contemplate the globalized avenues of free trade with gratitude.
 
-There are two reasons for this. The first, to put it bluntly, is money. Money allows us to purchase the work of others without giving any  thought to them as human beings. Unlike our ancestors in their primitive townships, we rarely have to meet face-to-face the people who've invented, bulit, shipped, or supplied our goods. No relationship has to be built before an exchange can take place. Simply agree on as price, and you can have any goods you wish without taking a second thought for the human being involved on the other side of the transaction. In this way, money makes us feel more independent than we actually are. Each of us senses the hold that it has over our fellows. We know that if we bid highly enough we can buy ourselves out of the time-consuming labor of building relationships. Money is kind of like magic in that way. It gives us a set of rituals to perform and promises that if we do so we'll be able to wield power over others. The illusion is created that having enough money to buy something is the equivalent of knowing how to make it yourself. Gratitude for the anonymous men and women who make up the supply chain rerely makes its way into our consciousness.
+There are two reasons for this. The first, to put it bluntly, is money. Money allows us to purchase the work of others without giving any  thought to them as human beings. Unlike our ancestors in their primitive townships, we rarely have to meet face-to-face the people who've invented, built, shipped, or supplied our goods. No relationship has to be built before an exchange can take place. Simply agree on as price, and you can have any goods you wish without taking a second thought for the human being involved on the other side of the transaction. In this way, money makes us feel more independent than we actually are. Each of us senses the hold that it has over our fellows. We know that if we bid highly enough we can buy ourselves out of the time-consuming labor of building relationships. Money is kind of like magic in that way. It gives us a set of rituals to perform and promises that if we do so we'll be able to wield power over others. The illusion is created that having enough money to buy something is the equivalent of knowing how to make it yourself. Gratitude for the anonymous men and women who make up the supply chain rarely makes its way into our consciousness.
 
-Anonymity, in fact, is the second root cause of the free-trade paradox. Modernity has emancipated everyone from the limits of location and community. By and large, when we trade, we trade with strangers; when we watch, read, or listen to stories, the tellers of the tales are strangers. As opposed to the ancestors Tocqueville compares us to, we do not know the people with whom we have to do, in either the economic or the political sphere. This is simply the shadow side of the miracle of markets, which, for the first time in history, have allowed strangers to look after each other. They've also allowed each of us to live more and more of our lives exclusively as strangers to other people. This is how Tocqueville-rather peddimistically-describes us: Each, standing apart, is like a stranger to the destiny of others; his children and personal friends forming for him the entire human race. As for the remainder of his fellow citizens, he is beside them, but he does not see them. He touches them, but he does not feel them. He exists only in and for himself.
+Anonymity, in fact, is the second root cause of the free-trade paradox. Modernity has emancipated everyone from the limits of location and community. By and large, when we trade, we trade with strangers; when we watch, read, or listen to stories, the tellers of the tales are strangers. As opposed to the ancestors Tocqueville compares us to, we do not know the people with whom we have to do, in either the economic or the political sphere. This is simply the shadow side of the miracle of markets, which, for the first time in history, have allowed strangers to look after each other. They've also allowed each of us to live more and more of our lives exclusively as strangers to other people. This is how Tocqueville-rather pessimistically-describes us: Each, standing apart, is like a stranger to the destiny of others; his children and personal friends forming for him the entire human race. As for the remainder of his fellow citizens, he is beside them, but he does not see them. He touches them, but he does not feel them. He exists only in and for himself.
 
 The last sentence but one is as apt a summary as one could hope to come by of how each of us functions in the modern economy:"He touches them, but he does not feel them."
 
@@ -113,28 +113,28 @@ C. Music makes him feel easy.
 D. He seldom puts headphones on.
 choose C （√）
 
-2. How did Bruce feel after he lied to Mike?
+1. How did Bruce feel after he lied to Mike?
 A. Regretful.
 B. Satisfied.
 C. Surprised.
 D. Thankful.
 choose A （√）
 
-3. In what way are Bruce and Mike similar to each other?
+1. In what way are Bruce and Mike similar to each other?
 A. They are both shy.
 B. They both like old songs.
 C. They are in the same band.
 D. They used to take the bus to school.
 choose B （√）
 
-4. What is the right order of the following events according to the passage? 1.Bruce's eyes lit up. 2. Bruce's face turned red. 3. Bruce shared his headphones. 4. Bruce told his best time to his mom.
+1. What is the right order of the following events according to the passage? 1.Bruce's eyes lit up. 2. Bruce's face turned red. 3. Bruce shared his headphones. 4. Bruce told his best time to his mom.
 A. 2134
 B. 2341
 C. 3214
 D. 3142
 choose A （√）
 
-5. What is the best title for the passage?
+1. What is the best title for the passage?
 A. An amazing Band
 B. The Ways of Making Friends
 C. The Music from Headphones
@@ -235,14 +235,14 @@ A. Tears can always be good for eyes.
 B. Tears from onions have harmful
 C. Crying is always bad.
 D. Crying when you are sad is good for health.
-choos D (√)
+choose D (√)
 
 4. What is the best title for the passage?
 A. Protecting Eyes Is Important
 B. Hiding Feelings Is Necessary
 C. Let Tears Drop When You Feel Down
 D. Sleeping Is Relaxing
-choos C (√)
+choose C (√)
 
 
 One upon a time, there was a little horse living with his mother alone on a farm happily. One sunny morning, his mother told him to take some cron to the other side of the river.
@@ -366,3 +366,31 @@ Before the 1970s, motorcycle helmets were made of plastic, offering little prote
 With the development of technology, modern helmets are smarter. Through Bluetooth connected speakers, riders can make telephone calls as they travel along the road. Cameras are also found in modern helmets. They can record what is happening ahead like the cameras in cars and they are easy to control through voice. The visors in certain helmets are able to change their colour. They become dark when the sun shines too brightly or when strong light from cars and trucks hit riders' faces. In this way, riders can avoid strong light and see better.
 
 These days, AI is changing people's way of life. For motorcycle riders, AI can now be placed inside helmets to achieve greater safety. One such example is the iC-R smart helmet. This helmet can show the objects around the motorcycle. The riders don't need to turn their heads or take their eyes off the road ahead to get a better sense of the road situation. The helmet can also receive all the important information, such as speed, direction and traffic accidents. When a rider decides where to go, the helmet shows different ways to get there on the inside of the visor. It can even warn the rider when necessary, like when a motorcycle gets too close to a car.
+
+1. Why does the writer mention the number "1872" in Paragraph 1?
+A. To show the fun of riding motorcycles.
+B. To explain the influence of strong wind.
+C. To tell the importance of wearing helmets.
+D. To pint out the danger of fast motorcycling.
+choose C (pass)
+
+2. What does the underlined word "They" in Paragraph 3 refer to?
+A. Riders
+B. Cameras
+C. Speakers
+D. Visors
+choose D (failed) the correct answer is B
+
+3. What is special about the iC-R smart helmet?
+A. It speeds up the motorcycle.
+B. It sends warnings to other riders.
+C. It offers riders traffic information.
+D. It clears the flying pieces on the road.
+choose C (pass)
+
+4. What's the main idea of the text?
+A. Motorcycle riders are learning AI skills.
+B. Motorcycle helmets with AI are in great need.
+C. Motorcycling is becoming more and more popular.
+D. Motorcycle helmets are getting smarter and safer.
+choose D (pass)
