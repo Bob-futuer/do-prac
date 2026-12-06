@@ -536,3 +536,45 @@ B. A woman's kindness.
 C. A woman's hobby.
 D. A woman's record.
 choose B (pass)
+
+
+
+
+Melbourne climber Bianca Adler has become the youngest Australian to reach the top of Mount Qomolangma. The 18-year-old student reached the world's highest mountain on Wednesday morning. This success made her a record-breaking climber.
+
+Last year, Bianca tried to climb the mountain but failed. Bad weather forced her to turn back just 400 meters from the top. This year, she did not give up. Her mother, Fiona, shared the good news. She said Bianca sounded a bit tired but very happy on the radio. Bianca told her parents that she felt good, though it was very cold and windy at the top.
+
+Safety was very important for this trip. To avoid the long line of people and getting cold in the line, Bianca started her final climb in the dark. Her mother explained that this was a small price to pay for a safe and successful climb. Being there early meant she could climb at her own speed and stay warm.
+
+Bianca is an experienced climber. She is already the youngest woman to climb two other famous mountains, Manaslu and Ama Dablam. On her way to the top of Qomolangma, she faced a dangerous area called the Khumbu Icefall. Because of other dangers there, climber had to wait at the base camp. Bianca used this waiting time wisely. She climbed a nearby mountain and slept on the top to help her body get used to the thin air.
+
+After reaching the top, she took some photos and started to go down quickly. At the time of writing, she was resting safely at Camp 4. Her mother reminded everyone that climbing down is also a hard challenge.
+
+
+1. What caused Bianca's failure last year?
+A. Thin air.
+B. Bad weather.
+C. Low energy.
+D. Little experience.
+choose B (pass)
+
+2. Why did Bianca start climbing in the dark?
+A. To sleep on the top.
+B. To enjoy the sunrise.
+C. To take more photos.
+D. To avoid the crowds.
+choose D (pass)
+
+3. What did Bianca do while waiting at the base camp?
+A. She rested to save energy.
+B. She taught others to climb.
+C. She waited for good weather.
+D. She climbed a nearby mountain.
+choose D (pass)
+
+4. Which is the best title for the text?
+A. A Young Girl's Travel Dream
+B. The Most Dangerous Mountain
+C. The Youngest Australian on Qomolangma
+D. Advice on Climbing Mount Qomolangma
+choose C (pass)
