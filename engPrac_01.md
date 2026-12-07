@@ -578,3 +578,43 @@ B. The Most Dangerous Mountain
 C. The Youngest Australian on Qomolangma
 D. Advice on Climbing Mount Qomolangma
 choose C (pass)
+
+
+
+
+With the development of science and technology, many fields have changed a lot, including education. "Xiao An" is a humanoid robot. It is 1.4 meters tall and 35 kilograms in weight. It looks and acts like a real teacher. Recently, a science lesson was given by it at a primary school in Hefei, Anhui Province. This special class showed how AI can help teach students.
+
+The science class was about designing musical instruments. "Xiao An" worked with the human teacher. It helped students learn about sound in a fun way. Before class began, "Xiao An" played sounds from different musical instruments. This made the students very curious. They started guessing the names of the instruments. The robot was smart enough to understand students' feelings and it could answer questions quickly. Instead of just giving simple answers, it encouraged students to find answers by themselves. The students were excited to see a robot teaching them in class. "It is a great helper and makes our science class much more fun!" said a student after class.
+
+"Xiao An" is the world's first of its kind to teach in a classroom. The class is the robot's first public test with real teachers and students. In the future, it will have more functions and may teach other subjects too. 
+
+Would you like to have such a robot teacher in your classroom?
+
+
+1. What subject did "Xiao an" teach in the school?
+A. Physics.
+B. Chemistry.
+C. Science.
+D. Music.
+choose C (pass)
+
+2. How could "Xiao An" help teach in class?
+A. By designing musical plays.
+B. By telling some jokes to students.
+C. By understanding how students felt.
+D. By asking students strange questions.
+choose C (pass)
+
+3. What can we learn about “Xiao An" from Paragraph 3?
+A. It has been used to teach other subjects.
+B. It has used in many different schools.
+C. It is much more helpful than a real teacher.
+D. It is the first humanoid robot to teach in class.
+choose A (failed) the correct answer is D
+
+4. What does the writer think of "Xiao An"?
+A. He supports it.
+B. He finds it expensive.
+C. He can't stand it.
+D. He shows no interest.
+choose C (failed) the correct answer is A
