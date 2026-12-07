@@ -618,3 +618,44 @@ B. He finds it expensive.
 C. He can't stand it.
 D. He shows no interest.
 choose C (failed) the correct answer is A
+
+
+
+
+Li Jiaying is the first astronaut from Hong Kong, China. She has made history for China's space program. Li was born in an ordinary family and she studied computer science at the university of Hong Kong.
+
+After graduation, she refused high-paying job offers and chose to join the Hong Kong Police Force. Besides, she is also a mother of three children. While life is full of pressure, she always keeps a healthy lifestyle and a strong will.
+
+Li Jiaying's dream of space began when she watched Yang Liwei's historic flight. Moved by Yang Liwei, she hoped that one day she could fly into space for China as a female astronaut. In 2022, when the astronaut selection was held in Hong Kong for the first time, she decided to have a try.
+
+She stood out after strict tests on health, psychology and professtional skills. In June 2024, she became a member of China's fourth-generation astronauts. She received hard training, overcame many difficulties, and improved her space knowledge step by step. In May 2026, Li Jiaying flew into space aboard Shenzhou-23.
+
+Li's story proves to us that no matter where we are, as long as we hold on to our dreams, keep working hard and never give up, we can finally shine above the stars.
+
+1. What did Li Jiaying study at the University of Hong Kong according to the text?
+A. Social psychology.
+B. Space knowledge.
+C. Health management.
+D. Computer science.
+choose D (pass)
+
+2. Who moved Li Jiaying to go to space?
+A. Yang Liwei.
+B. A policeman.
+C. Her teacher.
+D. Her children.
+choose A (pass)
+
+3. Which of the following best describes Li Jiaying?
+A. Kind and patient.
+B. Helpful and honest.
+C. Positive and hard-working.
+D. Polite and warm-hearted.
+choose C (pass)
+
+4. Where can we probably read this text?
+A. In a book review.
+B. In a newspaper.
+C. In a sports magazine.
+D. In a police report.
+choose B (pass)
