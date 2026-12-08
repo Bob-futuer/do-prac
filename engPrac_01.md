@@ -803,3 +803,73 @@ D. Elephants share close social connections.
 choose C (failed) the correct answer is D
 
 
+ 
+
+ Do you read or write reviews online? Many people do. They write them for products, restaurants, videos and more. How important are online reviews? Our yearly customer survey found that 85% of the customers think reviews help them decide whether to make a purchase.
+
+ But not every review is fair or honest. Some are fake five-star reviews, some are impolite, and some depend on personal standards. If you're reading a review, think for yourself. Can you trust it? If you're writing a review, will you take it seriously? Ken and Emily's conversation may give you some inspiration.
+
+ Ken and Emily are having lunch at a coffee shop during a trip to another city.
+
+ Emily: Don't you think the food and service are really good today?
+
+ Ken: I do. My coffee is great, and the staff are friendly.
+
+ Emily: I think I'll leave a review for this coffee shop.
+
+ Ken: Do you think people will read it?
+
+ Emily: Of course. You read reviews before you try a new place, don't you?
+
+ Ken: Yes. I read both positive and negative ones.
+
+ Emily: Me too. They help me decide whether to try a place out.
+
+ Ken: Helpful reviews can make a big difference.
+
+ Emily: For this coffee shop, I'll say what i ordered, how the service was and how clean this place was.
+
+ Ken: That's a good idea. Have you ever written negative reviews?
+
+ Emily: Hardly ever! I usually leave five-star reviews.
+
+ Ken: People are often guided by reviews from other people. So, if something really goes wrong, i'll try to be kind and explain how it can be improved.
+
+ Emily: You have a point! A review should be honest.
+
+ People place great importance on online customers' review. Listen to both sides--that's how you see the full picture. And when you leave a review, stick to the facts and pay attention to your manners.
+
+1. Why are online reviews important?
+A. They are made by 85% of the customers.
+B. They provide the experts' suggestions online.
+C. They help people make purchasing decisions.
+D. They depend on people's personal preference.
+choose C (pass)
+
+2. How can we leave a helpful review according to the text?
+A. By avoiding bad experiences.
+B. By telling the truth in a kind way.
+C. By writing as soon as possible.
+D. By asking sellers to write reviews.
+choose B (pass)
+
+3. Which review for the coffee shop is probably from Emily?
+A. Delicious dishes with low prices.
+B. Sunny beach, convenient transportation.
+C. Tasty coffee, clean shop, nice staff.
+D. Something wrong with food and service.
+choose C (pass)
+
+4. Why is the conversation mentioned?
+A. To stress the importance of writing travel guides.
+B. To recommend a nice coffee shop at a new place.
+C. To show online reviews should be taken seriously.
+D. To explain the process of writing different reviews.
+choose C (pass)
+
+5. Which opinion may the writer agree with?
+A. Reviews should help readers see the full picture.
+B. Reviews that are impolite help sellers to improve.
+C. Reviews should be kind and make sellers feel happy.
+D. Reviews are more important for sellers than for readers.
+choose A (pass)
