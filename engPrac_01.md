@@ -738,3 +738,68 @@ Service & Prices
 Basic Member: $2 an hour. You can use high-speed Wi-Fi and a locker.
 
 Monthly Member: $40 a month. You can use the space as long as you like and print up to 50 pages for free.
+
+
+
+1. When can users go to Green-Hub?
+A. At 8:30 a.m. on Sunday.
+B. At 9:00 p.m. on Saturday.
+C. At 10:00 a.m. on Thursday.
+D. At 9:00 a.m. on a public holiday.
+choose C (pass)
+
+2. What is the right order of entering Green-Hub? 1 Getting a QR code. 2 Booking a seat online. 3 Scanning the QR code.
+A. 1-2-3
+B. 2-1-3
+C. 1-3-2
+D. 2-3-1
+choose B (pass)
+
+3. What is the main purpose of the text?
+A. To compare working spaces.
+B. To invite people to Green-Hub.
+C. To explain Green-Hub's user rules.
+D. To show Green-Hub's free service.
+choose C (pass)
+
+
+
+Scientists say they have found signs with the help of AI tools that elephants call each other by "names". "They have this ability to call certain members of their family with a special call," said Mickey Pardo, the professor of the study.
+
+Elephants' loud calls might be their best-known sounds, but lower-pitched rumbles are more meaningful, as they are used in many social situations. Elephant rumbles can be hard for human ears to tell apart, so the researchers used AI to study different elephant calls. To understand these rumbles, the researchers studied calls made by family groups of elephants in Kenya. Some elephants seemed to answer certain rumbles from other elephants, and the researchers put those sounds into their AI tool. "If the calls have something like a name, you should be able to find out who the call is for," Dr. Pardo said. The scientists found that their AI tool could tell which elephant a rumble was for.
+
+The researchers also did fieldwork and played recordings of rumbles to elephants while filming how they moved. They found that elephants paid more attention when a call was for them than when it was for another elephant, lifting their ears and making their own low sounds in reply. These results clearly showed that elephants could tell whether a call was for them.
+
+Other animals have also been found to call one another by what scientists have called "names." But those "names" are often copies of sounds that other animals make. African elephants, however, may be the first nonhuman animals shown to call one another by names using sounds that are not copied, more like the way humans use names.
+
+Researchers say this finding is important because it shows how strong elephant social relationships are. "Social connection is very important to everything about elephants," one researcher said. Understanding elephant communication could also help people better protect these animals.
+
+1. Why did the researchers turn to AI tools?
+A. To record elephants' loud calls.
+B. To study hard-to-tell rumbles.
+C. To find family groups in Kenya.
+D. To give elephants special names.
+choose B (pass)
+
+2. What was the finding of the sound tests?
+A. Elephants stayed in groups.
+B. Elephants gave more answers.
+C. Elephants knew calls for them.
+D. Elephants followed every call.
+choose C (pass)
+
+3. Why are the "names" of elephants special?
+A. Because they use copied names.
+B. Because they show strong feelings.
+C. Because they are easy to be heard.
+D. Because they work like human names.
+choose D (pass)
+
+4. What does the study about elephants show?
+A. AI can name animals correctly.
+B. Animal calls might be studied better.
+C. Elephants need more human help.
+D. Elephants share close social connections.
+choose C (failed) the correct answer is D
+
+
