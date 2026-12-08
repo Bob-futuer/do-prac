@@ -659,3 +659,46 @@ B. In a newspaper.
 C. In a sports magazine.
 D. In a police report.
 choose B (pass)
+
+
+A famous story from New Book of Tang tells of Yang Yuhuan. She loved lychees, a fruit that grew in faraway southern China and would easily go bad during transportation. To make her happy, Emperor Xuanzong ordered the riders to bring lychees to Chang'an. When the lychees finally arrived, they were still fresh. This makes people surprised at how fast the ancient postal system was!
+
+In fact, China's postal system started over 3,000 years ago in the Zhou Dynasty. Workers called "Xingfu" carried government orders and army messages. At that time, many places had institutions similar to post stations, but with different names. When the Qin State unified China, it made them use the same name--"You", which is still used in China's postal industry today.
+
+While the postal system was well-developed during the Qin and Han dynasties, only the government could use it.Ordinary people had to depend on friends or family to send letters and other things.
+
+During the Sui and Tang dynasties, the postal system took shape, centered around the capital and reaching all parts of the country. The poet Cen Shen wrote, "One post station after another, the post riders flow like stars, setting off from Xianyang in the morning and reaching the top of Mount Longshan in the evening." This highly developed system allowed Yang to get her fresh lychees.
+
+In the Ming Dynasty, "security escort agencies" appeared. People paid them to protect their money and safety during travel.
+
+However, in the mid-19th century, China had to open its doors to the West. This led to big changes in the postal industry. Finally, in 1913, the ancient postal system officially came to an end.
+
+
+
+1. Why does the text begin with a story?
+A. To introduce the topic
+B. To explain a book.
+C. To mention an emperor.
+D. To describe lychees.
+choose A (pass)
+
+2. What is the correct order of the following events?1 The postal system was mainly around the capital. 2 Only the government could use the postal system. 3 Many places had institutions similar to post stations.
+A. 1-2-3
+B 1-3-2
+C 2-1-3
+D 3-2-1
+choose D (pass)
+
+3. What does the underlined part "security escort agencies" probably mean in Chinese?
+A. 客栈
+B。 镖局
+C. 书院
+D. 钱庄
+choose B (pass)
+
+4. What is the best title for the text?
+A. Big Changes in Money Safety
+B. Development of Lychee Business
+C. Postal System in Ancient China
+D. Transportation in the Tang Dynasty
+choose C (pass)
