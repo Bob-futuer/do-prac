@@ -702,3 +702,39 @@ B. Development of Lychee Business
 C. Postal System in Ancient China
 D. Transportation in the Tang Dynasty
 choose C (pass)
+
+
+
+Welcome to "Green-Hub" Co-working Space
+
+"Green-Hub" is a shared study and work space for students and people who work online. It helps people study or work better.
+
+Opening Hours
+
+Mon.--Fri. 8:30 a.m.--10:00 p.m.
+
+Sat.--Sun. 9:00 a.m.--8:00 p.m.
+
+Note: Closed on public holidays.
+
+Booking & Check-in
+
+Online Booking: Users must book a seat on the "Green-Hub" app one day before they come.
+
+Check-in: After you book successfully, you will get a QR code. Please scan it at the front desk to enter.
+
+If you Cannot Come: Please cancel your booking at least 2 hours before your start time.
+
+Zone Rules
+
+Quiet Zone (Zone A): No talking or phone calls. Please keep your phone and computer silent.
+
+Communication Zone (Zone B): Group discussions are allowed here. Please keep your voice low.
+
+Drinks Zone (Zone C): Free water and tea are provided. You may bring snacks, but hot food with strong smells is not allowed.
+
+Service & Prices
+
+Basic Member: $2 an hour. You can use high-speed Wi-Fi and a locker.
+
+Monthly Member: $40 a month. You can use the space as long as you like and print up to 50 pages for free.
