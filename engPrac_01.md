@@ -974,3 +974,70 @@ B. Governments have responsibilities in regulating social media and teens' smart
 C. Parents should provide guidance to their teens in the use of social media.
 D. Online dangers are as serious as problems with teenagers' mental health.
 choose A (pass)
+
+
+
+
+What does self-discipline look like at work? Sometimes, it's the ability to resist temptation, such as distractions to avoid a particular task. Other times it's the ability to persist with a task when your energy and motivation seem low.
+
+me:工作中的自律看起来是怎样的?有时,是抵抗诱惑的能力,例如在特定任务中避免让人分心的东西.另一些时候是在能量以及动机不强的时候坚持执行任务的能力.
+
+standard:自律在职场中是什么样子?有时,自律意味着抵御诱惑,比如抛开杂念、专心完成某项工作。另一些时候，自律是在精力不足、动力低迷时依旧坚持完成任务。
+
+
+What do you believe about the nature of your own self-discipline? Is it something that runs on internal energy that is spent with use? Or is it something that is bolstered as you apply it and persist?
+
+me:你相信人天生就能够自律吗?就像有些东西运行在身体内部供身体使用吗?或者是那些供你坚持、一直存在的东西吗？
+
+standard:你如何看待自身自律的本质?自律依靠内在能量运转,一旦使用就会消耗殆尽吗?还是说,越是主动运用、咬牙坚持，自律能力就越能得到增强？
+
+Your answer matters, as it determines how much self-discipline you experience. For years, research in psychology pointed to self-control as a resource that is depleted with use and needs to be restored through breaks, rest, or sleep. More recently, however, research points to the importance of mindset. If you view self-discipline as an expendable resource, your willpower tends to fade with use. If you believe that exercising your self-control strengthens and fuels it, that is more likely to be your experience as you resist temptation or push yourself to get something done that is not appealing.
+
+me:你的答案是怎样的,就决定了你的自律经历有多少.这些年,心理学方面的研究指出自控作为一种资源随着使用会逐渐耗尽,需要人通过休息、睡觉等来储存恢复。然而，研究也指出思维的重要性。如果你看待自律是一种一次性消耗性的资源，你的意志力就会随着使用而逐渐衰弱。如果你相信通过训练能够使得自控力逐渐增强，那么你的抵抗诱惑的经历就会越来越多，促使你脱离那些东西的吸引。
+
+standard：你的看法至关重要，因为它决定了你能发挥出多少自律能力。多年以来，心理学相关研究认为自控力是一种资源，使用后会被消耗，需要通过间歇休息、静养或者睡眠来恢复。但近期更多研究表明，心态发挥着关键作用。如果你把自律看作一种会耗尽的资源，意志力往往越用越弱。如果你相信锻炼自控力能够使其增强、为其赋能，那么当你抵御诱惑、逼迫自己完成缺乏吸引力的事情时，你更有可能拥有这样的体验。
+
+If you don't already view self-discipline as a force that feeds itself, what might you do? Reflect on times that you had initial difficulty resisting temptation, getting started on something, or sticking with it, but pushed ahead and accomplished the task or met the goal. That's the kind of experience we're talking about with this particular belief about self-discipline, and you've already had such an experience, so you've shown that it's possible. When you feel your willpower and motivation fading, remind yourself of those previous experiences and imagine the same happening now.
+
+me:
+
+What if your experiences have always seemed to indicate that your self-control diminishes with use, and you need breaks to recharge? There's nothing wrong with that as long as you can afford to take those breaks. If not, remind yourself that not everyone experiences self-discipline as a depletable resource and that your experience might be different if you focus on gathering more energy at this pint rather than focusing on how difficult it is to continue or the need for a break.
+
+Also, if you know someone who is a role model of self-discipline, picture that person in your situation, persisting in the task. Regardless of how you do it, as you push forward to continue to accomplish progress, be sure to mentally reinforce yourself by taking pride in your ability to exert more willpower as you persist.
+
+The benefits of exerting willpower are cumulative. Your self-discipline is akin to a muscle, and each time you resist temptation or persist in a task despite a lack of motivation, you strengthen that muscle, leading to less effort and resistance in similar instances in the future.
+
+1. What plays an important role in determining how much self-discipline people experience?
+A. Their belief about the nature of motivation.
+B. Their use of internal energy for persisting.
+C. Their conception of self-discipline.
+D. Their ability to resist temptation.
+Choose B
+
+2. What did years of research suggest about self-discipline?
+A. It is a depletable resource.
+B. It is bolstered through use.
+C. Its strength is dependent on willpower.
+D. Its exercise is an exhausting experience.
+choose C
+
+3. Why does the author ask us to reflect on our experience of meeting the goal despite initial difficulty?
+A. To show the urgency of abandoning outdated beliefs about self-control.
+B. To show the feasibility of viewing self-discipline as a force fueling itself.
+C. To support the argument for persistence in workplace accomplishments.
+D. To add evidence to consistent findings in previous psychological research.
+choose D
+
+4. What are we advised to do if we cannot afford to take breaks to recharge?
+A. Figure out what has gone wrong.
+B. Focus on the hardest part of our task.
+C. Exert ourselves to go on with the work.
+D. Gather new energy from people around.
+choose D
+
+5. Why does the author compare our self-discipline to a muscle?
+A. The more it is applied, the more resistance it encounters.
+B. The more it is exerted, the more proud we become. 
+C. The more it is enforced, the stronger our willpower proves.
+D. The more it is exercised, the more strengthened it gets.
+choose D
