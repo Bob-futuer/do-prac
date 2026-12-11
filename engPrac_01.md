@@ -1071,3 +1071,71 @@ B. The more it is exerted, the more proud we become.
 C. The more it is enforced, the stronger our willpower proves.
 D. The more it is exercised, the more strengthened it gets.
 choose D
+
+
+On a warm October morning, Daniel Agok woke up to another disappointing day at his school in Wanyjok, South Sudan. The classes he had planned teaching computer skills to aspiring young professionals were canceled, due to an unreliable diesel generator and the absence of a municipal power grid in his area. Now, he would be losing frustrated customers as well as income. Agok is just one of the hundreds of millions of people in sub-Saharan Africa, many of whom are business owners, who still do not have dependable electricity. This inequitable access to energy continues to put their livelihood and future at risk.
+
+十月的一个温暖清晨,南苏丹瓦尼约克的丹尼尔.阿戈克在学校醒来,迎来的又是令人失望的一天.他原计划教授有志青年学习计算机技能的课程被迫取消,原因是当地柴油发电机供电不稳定,而且所在地区没有市政电网.如今,他不仅会失去收入,还会失去那些感到沮丧的客户.阿戈克只是撒哈拉以南非洲数亿人口中的一员,其中许多人都是企业经营者,但他们至今仍无法获得稳定可靠的电力供应.这种不平等的能源获取机会,持续激励着他们的生计和未来.
+
+The current system keeps a lid on the economic talents of people like Agok and his students. We must instead unleash their abilities and let Africa reach its true economic potential. That means wiring Africa with clean, dependable energy.
+
+当前的电力供应体系压制了像阿戈克和他的学生这类人群的经济才能.相反,我们应该释放他们的潜力,让非洲真正实现其经济发展潜能.这意味着要为非洲铺设清洁、可靠的能源网络。
+
+Historically, national governments on the continent have led electrification efforts, but fewer than half of the people surveyed say that the national grid is providing a reliable supply of electricity.
+
+从历史上看，非洲各国政府一直主导电气化建设工作，但不到一半的受访者表示国家电网能够提供稳定可靠的电力供应。
+
+This has led to expensive and harmful temporary "solutions". In Nigeria alone, experts estimate people spend $13 billion every year on fuel for toxic, polluting generators. That number will only grow as the continent's population hits 2.5 billion people by 2050. Deploying modern grid infrastructure with speed and at scale is essential to replacing these temporary solutions with reliable and affordable alternatives.
+
+这导致了一些代价高昂且有害的临时性“解决方案”。仅在尼日利亚，专家估计人们每年就要花费130亿美元购买燃料，用于那些有毒且污染环境的发电机。随着非洲人口到2050年预计达到25亿，这一数字还将继续增长。快速、大规模地部署现代化电网基础设施，是用可靠且负担得起的替代方案取代这些临时措施的关键。
+
+The rapidly growing private power sector in Africa holds the key to achieving the speed and scale necessary to close the continent's energy access gap. Private companies today are building world class infrastructure and driving forward economic growth with sustainable business models. In fact, many governments agree and have begun to embrace the private sector as partners in providing reliable power at scale. In South Africa, President Cyril Ramaphosa has streamlined licensing requirements and enlisted the private sector to play a key role.
+
+非洲迅速发展的私营电力行业，掌握着弥合非洲能源供应缺口所需速度和规模的关键。如今，私营企业正在建设世界一流的基础设施，并通过可持续的商业模式推动经济增长。事实上，许多政府对此表示认同，并已开始将私营部门视为实现大规模可靠供电的合作伙伴。在南非，总统西里尔。拉马福萨简化了许可证审批要求，并让私营部门在电力供应中发挥关键作用。
+
+South Africa is just one example. Across the continent, the private sector has delivered power faster and more reliably, and governments are increasingly turning to private partners.
+
+南非只是一个例子。在整个非洲大陆，私营部门提供电力的速度更快、可靠性更高，各国政府也越来越多地寻求与私营企业合作。
+
+With the right funding and structure in place, the private sector will come together to provide this essential service. After all, electrifying sub-Saharan Africa is a $350 billion opportunity.
+
+只要具备适当的资金支持和制度框架，私营部门就会携手提供这项至关重要的服务。毕竟，为撒哈拉以南非洲实现全面电气化，是一个价值3500亿美元的机遇。
+
+Today, Daniel Agok is steadily growing his business in South Sudan. His town of Wanyjok was electrified by a private company, providing clean, reliable, and affordable power to his business and his neighbors. Agok now operates his growing computer skills training business smoothly. His classes are no longer affected by the smell and the constant noise of the diesel generator, and he saves money with more affordable power. His students are developing hardware and software skills.
+
+如今，丹尼尔。阿戈克正在南苏丹稳步发展自己的事业。他所在的瓦尼约克镇已经由一家私营企业完成了电气化建设，为他的企业和邻居们提供了清洁、可靠且价格合理的电力。现在，阿戈克经营的计算机技能培训业务进展顺利。他的课程不再受到柴油发电机刺鼻气味和持续噪音的影响，而且由于电价更加实惠，他还能节省开支。他的学生们也能钻研硬件与软件方面的技能。
+
+1. What do we learn about the current electric supply system in Africa?
+A. It curbs the economic development of the continent.
+B. It mainly depends on the polluting diesel generators.
+C. It is the primary cause of inequitable distribution of wealth.
+D. It deprives many Africans of the opportunity to use computers.
+choose A (pass)
+
+2. What do we learn from the passage about Africa's past electrification efforts?
+A. They have failed to meet most Africans' need of a reliable power supply.
+B. They have failed to build a national grid to provide electric power.
+C. They have unleashed the true economic potential of the continent.
+D. They have aimed at wiring Africa with clean, dependable energy.
+choose B (failed) the correct answer is A
+
+3. What is essential to tackling the power supply shortage in Africa?
+A. Replacing temporary solutions with long-term strategies.
+B. Accelerating economic growth with sustainable policies.
+C. Restructuring national power generation companies.
+D. Putting in place a large-scale modern power grid speedily.
+choose A (failed) the correct answer is D
+
+4. What are many governments in Africa doing to solve the electricity supply problem?
+A. Focusing on building world-class infrastructures.
+B. Relying on the private sector for scale economy.
+C. Launching sustainable business models.
+D. Cooperating with private companies.
+choose D (pass)
+
+5. Why will private companies be motivated to join the effort of electrifying sub-Saharan Africa?
+A. There is big money to be made.
+B. They have enough funding in place.
+C. South Africa has set a successful example.
+D. Governments are turning to them for help.
+choose A (pass)
