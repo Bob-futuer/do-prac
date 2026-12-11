@@ -999,13 +999,27 @@ standard：你的看法至关重要，因为它决定了你能发挥出多少自
 
 If you don't already view self-discipline as a force that feeds itself, what might you do? Reflect on times that you had initial difficulty resisting temptation, getting started on something, or sticking with it, but pushed ahead and accomplished the task or met the goal. That's the kind of experience we're talking about with this particular belief about self-discipline, and you've already had such an experience, so you've shown that it's possible. When you feel your willpower and motivation fading, remind yourself of those previous experiences and imagine the same happening now.
 
-me:
+me:你是否认为自律是一种对自身的强迫行为,还是你不这么认为?这种看法反映在你对诱惑的抵抗难易程度上,尝试一些事情、坚持一些事情,并一直推进直到完成任务并达成目标.这是一种经历,我们常常谈论的关于自律的信念问题,如果你已经有了类似的经历,那么你会在不经意间显示出来.当你感到自己的意志力和动力不足的时候,不妨回想自己之前的经历,想象之前发生相似情况时的做法.
+
+standard:如果你尚且不认同自律可以自我赋能，不妨试试这样做。回想那些经历--起初你难以抵御诱惑、难以着手行动或是很难坚持下去，但仍然咬牙向前，最终完成任务、达成目标。这正是这种自律观念所对应的体验，而你曾经拥有过类似经历，这就证明这种状态是可以实现的。当你感到意志力和动力不断衰退时，回想过往这些经历，并设想当下自己也能做到。
 
 What if your experiences have always seemed to indicate that your self-control diminishes with use, and you need breaks to recharge? There's nothing wrong with that as long as you can afford to take those breaks. If not, remind yourself that not everyone experiences self-discipline as a depletable resource and that your experience might be different if you focus on gathering more energy at this pint rather than focusing on how difficult it is to continue or the need for a break.
 
+me:你是否总感觉自己的自控力总是随着使用而逐渐衰弱,总是需要休息来给自控力充电?没有什么事情比总是需要休息更糟糕了.或是,回想过去并不是每一个人都能自我赋能这种可消耗得资源,你的自我赋能可能是与别人不同的,你总是聚焦于获取更多的能量来输出而不是想着继续下去有多困难或者总是需要休息.
+
+standard:倘若过往经历似乎总是印证:自控力越用越少,你需要休息来恢复精力.只要你有条件休息,这种想法本身并无问题.如果无法休息,你要提醒自己:并非所有人都觉得自律是一种会枯竭的资源.此刻你不妨专注积蓄力量,而不是一味想着坚持有多艰难、一心想要休息，你的感受或许会有所改变。
+
 Also, if you know someone who is a role model of self-discipline, picture that person in your situation, persisting in the task. Regardless of how you do it, as you push forward to continue to accomplish progress, be sure to mentally reinforce yourself by taking pride in your ability to exert more willpower as you persist.
 
+me:另外,你如果了解了有些人将自律看作一种任务模型,在这个画像中场景中的人坚持完成任务.无论你是如何做的,只要你继续推进完成任务,确保自身的情绪一直亢奋,有更多的意志力供自身运用.
+
+standard:此外,如果你身边有自律的榜样,可以想象对方身处你的处境,会如何坚持完成任务.无论采用哪种方式,在你持续推进工作、不断取得进展时，一定要在内心鼓励自己，为自己能够持续调动意志力而感到自豪。
+
 The benefits of exerting willpower are cumulative. Your self-discipline is akin to a muscle, and each time you resist temptation or persist in a task despite a lack of motivation, you strengthen that muscle, leading to less effort and resistance in similar instances in the future.
+
+me:运用意志力的好处是会不断累积的.自律与锻炼肌肉是相似的,时刻抵抗诱惑、在缺乏动力的情况下依然坚持推进任务，意志力就会不断增强，就像锻炼肌肉一样，不断进行力量训练，类似的例子还有很多。
+
+standard:调动意志力带来的益处是不断累积的.自律如同肌肉,每当你抵御诱惑,或是在缺乏动力时依旧坚持完成任务,这块"肌肉"就得到锻炼.日后遇到相似情况,你付出的努力将会更少,遇到的阻力也会更小.
 
 1. What plays an important role in determining how much self-discipline people experience?
 A. Their belief about the nature of motivation.
