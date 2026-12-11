@@ -926,19 +926,35 @@ choose A (failed) the correct answer is D
 
 Smartphones have always posed challenges for parents of teens. From social media apps to excessive screen time, the digital world is as threatening as the physical.
 
+智能手机一直让青少年子女的家长们倍感头疼.从各类社交软件到过长的屏幕使用时间,数字世界潜藏的威胁不亚于现实世界.
+
 A new study shows that about half of parents of teens are worried about their teens being exposed to explicit content online. This is a valid concern, of course. But there are ways to alleviate the spread of explicit content, from changing the settings in their kids' phone to monitoring such content with apps like Bark.
+
+一项新研究显示,大约半数青少年家长担心孩子在网上接触到露骨不良内容.当然,这种担忧合情合理.不过有办法遏制这类不良内容的传播,既可以调整孩子手机的设置,也能借助Bark这类应用监控相关内容.
 
 Just as alarming, if not more so, is that the amount of time teens spend on social media can lead to anxiety and depression.
 
+同样令人警惕(甚至问题更为严重)的是,青少年花费大量时间使用社交媒体,可能引发焦虑与抑郁.
+
 Excessive screen time has detrimental effects, for a lot of obvious reasons. Constant media consumption inhibits healthy activities associated with childhood, like spending time outside, exercising, talking to friends and family. If it interferes with sleep, that's even worse.
+
+过长的屏幕使用时间会造成负面影响,原因显而易见.无休止地浏览网络媒介,会挤占青少年本该参与的健康活动,比如户外活动、体育锻炼、与亲友面对面交流。倘若上网还影响睡眠，情况就更加糟糕。
 
 Ample research shows too much smartphone use produces significant anxiety, depression, and feelings of isolation in teens. Teens log on to social media or spend time online trying to make connections, but end up feeling more alone and sad than ever. Faceless communication not only produces feelings of isolation and loneliness but increases instances of online bullying and susceptibility to criminal conducts.
 
+大量研究表明，过度使用智能手机极易使青少年产生严重焦虑、抑郁情绪，还会催生孤独感。青少年登录社交平台、上网本是想要建立社交联结，结果却感到前所未有的孤单与低落。这种不见面的线上沟通，不仅让人倍感孤立寂寞，还会增加网络霸凌的发生概率，也让青少年更容易受到不法行为侵害。
+
 Though i've banned most social media, i've still battled smartphone time with my own kids. A lot of the time i wish i could throw my kids' smartphones into the nearest lake. The convenience of communication--when they need a ride home from school after practice, for instance--often feels like it isn't worth the battle to keep their screen time low and productive, and continue to encourage "real-life" activities outside and with friends and family. I understand the addiction and often tell them i'm not sure how i would have handled having a smartphone as a teen. As an adult, i too, struggle with overuse.
+
+虽然我禁止孩子使用大部分社交软件，但依然要不断和自家孩子博弈手机使用时长。很多时候，我真想把他们的智能手机扔进就近的湖里。手机确实方便沟通--比如孩子训练结束后需要人接回家。可想要控制他们的屏幕时长、保证上网富有意义，持续鼓励他们走出家门，参与线下活动、陪伴亲友，这场拉锯常常让人觉得得不偿失。我明白手机带来的成瘾问题，也常常和孩子们说，我很难想象自己青少年时期如果拥有智能手机，会如何自控。即便身为成年人，我自己也难以避免过度使用手机。
 
 In a recent TV interview to promote a new film about a mother and daughter navigating social media use, actress Kate Winslet expressed her view on teens and social media--and her concern mirrors the trends. "I do definitely feel that the world of social media is frightening to parents because we don't really know what's there," she said. "We don't know how our children are using it. We don't know the effects that it's really having on them."
 
+女演员Kate Winslet近期为一部讲述母女应对社交媒体使用问题的新电影接受电视采访时,表达了她对于青少年与社交媒体的看法,她的担忧也契合当下普遍趋势.她说:"我真切认为,社交媒体世界让家长心生惶恐,因为我们根本不清楚网络上存在什么.我们不知道孩子如何使用社交媒体,也无法知晓它会对孩子产生怎样实实在在的影响."
+
 I don't think the U.S. government should regulate social media and teen smartphone use, but it is a vital topic for parents to understand and take seriously. Unfortunately, now, parents don't just have to worry about real-world dangers, but all the ones sneaking online and the effects they have on teenagers and their mental health.
+
+我并不认为美国政府应当出台法规管控社交媒体以及青少年使用手机的行为,但这一议题值得所有家长了解并高度重视.令人无奈的是,如今家长不仅要提防现实中的危险,还要警惕网络上无处不在的各类隐患,以及这些隐患对青少年心理健康造成的影响.
 
 1. What do around half of parents of teens do, according to a new study?
 A. They set their kids' phones to filter out obscene information.
