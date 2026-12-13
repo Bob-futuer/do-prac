@@ -1139,3 +1139,24 @@ B. They have enough funding in place.
 C. South Africa has set a successful example.
 D. Governments are turning to them for help.
 choose A (pass)
+
+
+
+
+Part 1
+
+Writing
+
+Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence "Faced with growing globalization, students realize that a deep understanding of traditional Chinese culture helps cultivate cultural confidence." You can make comments, cite examples or use your personal experiences to develop your essay.You should write at least 150 words but no more than 200 words.You should copy the sentence given in quotes at the beginning of your essay.
+
+Faced with growing globalization, students realize that a deep understanding of traditional Chinese culture helps cultivate cultural confidence. Indeed, only when we truly know our own culture can we stand firm in the tide of global cultural exchanges.
+
+面对日益深入的全球化,学生们意识到,深入了解中国传统文化有助于培养文化自信.的确,只有真正了解自己的文化,我们才能在全球文化交流的浪潮中站稳脚跟.
+
+A deep understanding of traditional Chinese culture if of great significance. To begin with, traditional culture, ranging from Confucian philosophy to calligraphy and tea art, embodies the wisdom of our ancestors, which serves as a constant source of national pride. Besides, in an era when different cultures interact frequently, a solid grasp of our cultural heritage enables us to tell Chinese stories well and present our values confidently to the world. Last but not least, cultural confidence rooted in tradition inspires young people to innovate while preserving the essence of our civilization.
+
+深入了解中国传统文化意义重大.首先,从儒家哲学到书法、茶艺，传统文化凝聚着我们祖先的智慧，是我们民族自豪感的不竭源泉。其次，在不同文化频繁交流的时代，对文化遗产的扎实掌握使我们能够讲好中国故事，自信地向世界展示我们的价值观。最后，植根于传统的文化自信激励着年轻人在传承中华文明精髓的同时不断创新。
+
+In conclusion, traditional Chinese culture is the foundation of our cultural confidence. As college students, we should take the initiative to learn, inherit and carry forward out splendid culture.
+
+总之，中国传统文化是我们文化自信的根基。作为大学生，我们应当主动学习、传承并弘扬我们的灿烂文化。
