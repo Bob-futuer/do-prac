@@ -1160,3 +1160,44 @@ A deep understanding of traditional Chinese culture if of great significance. To
 In conclusion, traditional Chinese culture is the foundation of our cultural confidence. As college students, we should take the initiative to learn, inherit and carry forward out splendid culture.
 
 总之，中国传统文化是我们文化自信的根基。作为大学生，我们应当主动学习、传承并弘扬我们的灿烂文化。
+
+1.
+The mother divided this banana pie         three equal pieces，making sure each child gets the same amount.
+A.into
+B.to
+C.in
+D.from
+选A(正确)
+
+2.
+The ages of the foreign students are from 16 to 22, with ____________ average of 19.
+A.an
+B.a
+C.the
+D.不填
+选C(错误,正确答案为A)
+
+3.
+Edison，a teacher，spares no effort                 up students' confidence and courage in learning.
+A. to building
+B. building
+C. to build
+D. in building
+选C(正确)
+
+4.
+(2025_中国银行)We have been working for 3 days. I’m ________ for a rest.
+A. needed
+B. died
+C. dying
+D. seeking
+选A(错误,正确答案为C)
+
+5.
+—Do you know the location of Pluto？
+—No, I  wish I __________ where it ___________.
+A. know, is
+B. knew, is
+C. know, be
+D. knew, was
+选B(正确)
