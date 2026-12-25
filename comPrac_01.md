@@ -302,3 +302,72 @@ int month = 0;
 }
 
 
+
+1.下列变量说明语句中，正确的是（）
+A
+char:a b c;
+B
+char a;b;c;
+C
+int x;z;
+D
+int x,z;
+选D(正确)
+
+2.
+以下代码中，使用位操作交换两个变量的值，哪种情况下会出问题？
+void swap(int *a, int *b) {
+*a ^= *b;
+*b ^= *a;
+*a ^= *b;
+}
+A
+当a和b的值相等时
+B
+当a和b指向同一个地址时
+C
+当a或b为负数时
+D
+任何情况下都没问题
+选B(正确)
+
+3.
+若有int c;，则while(c=getchar());是正确的 C 语句。请问这句话的说法是正确的吗？
+A 正确
+B 错误
+选A(正确)
+
+4.
+下列程序的运行结果是PP 10003，请为横线处选择合适的程序（ ）
+#include <stdio.h>
+#include <string.h>
+ 
+struct STU {
+    char name[10];
+    int num;
+};
+ 
+void f(char _____, int num) {
+    struct STU s[2] = {{"SS", 10001}, {"PP", 10002}};
+    num = s[1].num;
+    strcpy(name, s[1].name);
+}
+ 
+main() {
+    struct STU s[2] = {{"YY", 10003}, {"LL", 10004}}, *p;
+    p = s;
+    f(p->name, p->num);
+    printf("%s %d\n", p->name, p->num);
+}
+
+A
+*name
+B
+name[]
+C
+name
+D
+&name
+选AD(错误,正确答案为AB)
+
+
