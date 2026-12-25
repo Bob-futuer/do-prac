@@ -3,3 +3,8 @@
 .idea/
 cpp/*.exe
 cpp/build/
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+.obsidian/
